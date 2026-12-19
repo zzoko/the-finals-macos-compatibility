@@ -1,4 +1,0 @@
-266de42bcdee68a990a7c87aa037aae9f560ec55dae69438422c0c4faa429cff  THE FINALS — CrossOver 26.3 — NotProton Steam native — 0.1.0-alpha12.4.zip
-26e5e981d68df6df8603049cae28c78a1787f1220aec82e0560bbd8499a251f1  THE FINALS — CrossOver Preview 2026.11.11 — CrossOver Steam bottle — 0.1.0-alpha12.4.zip
-a2e43e33b0f24814503f56cbecb16c4366de7fde3ee22f2a0cf1ffcbd0188889  THE FINALS — CrossOver 26.3 — CrossOver Steam bottle — 0.1.0-alpha12.4.zip
-fb43c37a87c5f4fdd408c9ac361ff578d05c5407b42c2edf0eba6196abb01433  THE FINALS — CrossOver Preview 2026.11.11 — NotProton Steam native — 0.1.0-alpha12.4.zip
